@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task 4 Project</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🚀 My Portfolio</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#notes">Notes</a>
+        <a href="#products">Products</a>
+    </nav>
+</header>
+
+<section class="hero" id="about">
+    <h2>Hello, I'm Manohar</h2>
+    <p>Web Developer | C Programmer | Frontend Learner</p>
+</section>
+
+<!-- Notes App -->
+<section class="card" id="notes">
+    <h2>📝 Notes App (Local Storage)</h2>
+    <input type="text" id="noteInput" placeholder="Write note here">
+    <button onclick="addNote()">Add Note</button>
+    <ul id="noteList"></ul>
+</section>
+
+<!-- Product Listing -->
+<section class="card" id="products">
+    <h2>🛒 Products</h2>
+
+    <select id="filter" onchange="renderProducts()">
+        <option value="all">All Categories</option>
+        <option value="mobile">Mobile</option>
+        <option value="laptop">Laptop</option>
+    </select>
+
+    <select id="sort" onchange="renderProducts()">
+        <option value="default">Sort</option>
+        <option value="low">Price Low to High</option>
+        <option value="high">Price High to Low</option>
+    </select>
+
+    <div id="productList" class="grid"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
